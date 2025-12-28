@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Resume Builder</h1>
+  </header>
+  
+  <div class="container">
+    <h2>Enter Your Details</h2>
+    <form id="resumeForm">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="John Doe" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="john@example.com" required>
+
+      <label for="skills">Skills</label>
+      <textarea id="skills" placeholder="example, example, example"></textarea>
+
+      <label for="experience">Experience</label>
+      <textarea id="experience" placeholder="Enter your experience..."></textarea>
+
+      <label for="photo">Picture</label>
+      <input type="file" id="photo" accept="image/*">
+
+      <button type="submit">Generate</button>
+    </form>
+
+    <div id="resumeOutput"></div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
